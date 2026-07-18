@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | MediCare+ Multispeciality Clinic</title>
+  <meta name="description" content="View photos of MediCare+ clinic, modern medical equipment, our dedicated team and patient facilities." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://medicareplus.in/gallery.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gallery | MediCare+" />
+  <meta property="og:description" content="A visual tour of our clinic, equipment and team." />
+  <meta property="og:image" content="./images/banner 1.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="gallery">
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Gallery</h1>
+        <p>A glimpse inside our world of compassionate care.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a><span>/</span><span class="current">Gallery</span></nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Visual Tour</span>
+          <h2>Explore <span class="gradient-text">Our Spaces</span></h2>
+          <p>Filter by category to see specific areas of our clinic.</p>
+        </div>
+
+        <div class="gallery-filters reveal">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="clinic">Clinic</button>
+          <button data-filter="equipment">Equipment</button>
+          <button data-filter="team">Our Team</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="gallery-item reveal d1" data-cat="clinic" tabindex="0">
+            <img class="img-fade" src="./images/banner 1.jpeg" alt="Reception" loading="lazy" data-full="./images/banner 1.jpeg">
+            <div class="gi-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+            <div class="gi-overlay"><div><b>Reception</b><span>Welcoming lobby</span></div></div>
+          </div>
+          <div class="gallery-item reveal d2" data-cat="equipment" tabindex="0">
+            <img class="img-fade" src="./images/banner 2.jpg" alt="CT Scan" loading="lazy" data-full="./images/banner 2.jpg">
+            <div class="gi-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+            <div class="gi-overlay"><div><b>CT Scan</b><span>Advanced imaging</span></div></div>
+          </div>
+          <div class="gallery-item reveal d3" data-cat="team" tabindex="0">
+            <img class="img-fade" src="./images/doctor4.avif" alt="Doctors Team" loading="lazy" data-full="./images/doctor4.avif">
+            <div class="gi-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+            <div class="gi-overlay"><div><b>Doctors Team</b><span>Specialist care</span></div></div>
+          </div>
+          <div class="gallery-item reveal d1" data-cat="clinic" tabindex="0">
+            <img class="img-fade" src="./images/banner 3.webp" alt="Patient Room" loading="lazy" data-full="./images/banner 3.webp">
+            <div class="gi-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+            <div class="gi-overlay"><div><b>Patient Room</b><span>Comfortable care</span></div></div>
+          </div>
+          <div class="gallery-item reveal d2" data-cat="equipment" tabindex="0">
+            <img class="img-fade" src="./images/doctor5.webp" alt="Laboratory" loading="lazy" data-full="./images/doctor5.webp">
+            <div class="gi-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+            <div class="gi-overlay"><div><b>Laboratory</b><span>Diagnostic precision</span></div></div>
+          </div>
+          <div class="gallery-item reveal d3" data-cat="team" tabindex="0">
+            <img class="img-fade" src="./images/doctor6.jpg" alt="Nursing Team" loading="lazy" data-full="./images/doctor6.jpg">
+            <div class="gi-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></div>
+            <div class="gi-overlay"><div><b>Nursing Team</b><span>Compassionate support</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div id="floatingBtns"></div>
+
+  <script type="module">
+    import { initApp } from './js/main.js';
+    import { initGallery } from './js/gallery.js';
+    initApp();
+    initGallery();
+
+    requestAnimationFrame(() => {
+      document.querySelectorAll('.reveal:not(.in)').forEach(el => {
+        const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        io.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facilities | MediCare+ Multispeciality Clinic</title>
+  <meta name="description" content="World-class facilities at MediCare+ — laboratory, operation theatre, ICU, emergency, MRI, CT scan, ultrasound, pharmacy, ambulance, parking, private rooms and waiting lounge." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://medicareplus.in/facilities.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Facilities | MediCare+" />
+  <meta property="og:description" content="World-class medical facilities and infrastructure." />
+  <meta property="og:image" content="./images/banner 1.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="facilities">
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our Facilities</h1>
+        <p>World-class infrastructure designed for healing.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a><span>/</span><span class="current">Facilities</span></nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">State-of-the-Art</span>
+          <h2>Modern <span class="gradient-text">Facilities</span></h2>
+          <p>Every facility is designed for accuracy, safety and your comfort.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="facility-card reveal d1" tabindex="0">
+            <img class="img-fade" src="./images/banner 1.jpeg" alt="Advanced ICU" loading="lazy">
+            <div class="fc-overlay">
+              <div class="fc-icon">🏥</div>
+              <h3>Advanced ICU</h3>
+              <p>Modern intensive care unit with round-the-clock monitoring and life support.</p>
+            </div>
+          </div>
+          <div class="facility-card reveal d2" tabindex="0">
+            <img class="img-fade" src="./images/banner 2.jpg" alt="Diagnostic Lab" loading="lazy">
+            <div class="fc-overlay">
+              <div class="fc-icon">🔬</div>
+              <h3>Diagnostic Lab</h3>
+              <p>In-house pathology and imaging services with fast, accurate results.</p>
+            </div>
+          </div>
+          <div class="facility-card reveal d3" tabindex="0">
+            <img class="img-fade" src="./images/banner 3.webp" alt="Pharmacy" loading="lazy">
+            <div class="fc-overlay">
+              <div class="fc-icon">💊</div>
+              <h3>Pharmacy</h3>
+              <p>24/7 pharmacy for medicines and healthcare essentials.</p>
+            </div>
+          </div>
+          <div class="facility-card reveal d4" tabindex="0">
+            <img class="img-fade" src="./images/doctor4.avif" alt="Emergency" loading="lazy">
+            <div class="fc-overlay">
+              <div class="fc-icon">🚑</div>
+              <h3>Emergency Care</h3>
+              <p>Rapid response emergency services with a dedicated trauma team.</p>
+            </div>
+          </div>
+          <div class="facility-card reveal d1" tabindex="0">
+            <img class="img-fade" src="./images/doctor5.webp" alt="Operation Theater" loading="lazy">
+            <div class="fc-overlay">
+              <div class="fc-icon">🛏️</div>
+              <h3>Operation Theater</h3>
+              <p>State-of-the-art operating suites for multi-speciality surgery.</p>
+            </div>
+          </div>
+          <div class="facility-card reveal d2" tabindex="0">
+            <img class="img-fade" src="./images/doctor6.jpg" alt="Maternity Ward" loading="lazy">
+            <div class="fc-overlay">
+              <div class="fc-icon">👶</div>
+              <h3>Maternity Ward</h3>
+              <p>Comfortable maternity rooms and neonatal care with expert support.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Quality Standards</span>
+          <h2>Accredited &amp; <span class="gradient-text">Certified</span></h2>
+        </div>
+        <div class="grid grid-3" id="qualityGrid"></div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div><h2>Tour Our Clinic in Person</h2><p>Visit us to experience our facilities firsthand. We'd love to show you around.</p></div>
+          <div class="cta-actions"><a href="./contact.html" class="btn btn-white btn-lg">Schedule a Visit</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div id="floatingBtns"></div>
+
+  <script type="module">
+    import { initApp } from './js/main.js';
+    initApp();
+
+    const quality = [
+      { icon: '🛡️', t: 'NABH Accredited', d: 'National Accreditation Board for Hospitals & Healthcare.' },
+      { icon: '📜', t: 'ISO 9001:2015', d: 'Internationally recognised quality management system.' },
+      { icon: '🏆', t: 'NABL Certified Lab', d: 'Our diagnostic lab meets national quality standards.' },
+    ];
+    document.getElementById('qualityGrid').innerHTML = quality.map((q, i) => `
+      <div class="info-card reveal d${i + 1}">
+        <div class="ic-icon">${q.icon}</div>
+        <h3>${q.t}</h3>
+        <p>${q.d}</p>
+      </div>`).join('');
+
+    requestAnimationFrame(() => {
+      document.querySelectorAll('.reveal:not(.in)').forEach(el => {
+        const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        io.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

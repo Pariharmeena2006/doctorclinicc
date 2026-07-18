@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://medicareplus.in/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://medicareplus.in/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://medicareplus.in/doctors.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://medicareplus.in/doctor-details.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://medicareplus.in/departments.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://medicareplus.in/services.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://medicareplus.in/facilities.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://medicareplus.in/gallery.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://medicareplus.in/blog.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://medicareplus.in/blog-details.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://medicareplus.in/appointment.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://medicareplus.in/faq.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://medicareplus.in/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://medicareplus.in/privacy-policy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://medicareplus.in/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

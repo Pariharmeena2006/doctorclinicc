@@ -1,0 +1,100 @@
+/* =============================================================
+   MediCare+ — Animations  (v2 — premium refinement)
+   ============================================================= */
+
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.12); opacity: 0.72; } }
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-24px) translateX(12px); }
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+@keyframes scrollWheel {
+  0% { opacity: 1; transform: translate(-50%, 0); }
+  100% { opacity: 0; transform: translate(-50%, 15px); }
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes popIn { 0% { opacity: 0; transform: scale(0.8); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+@keyframes gradientShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes slideInRight { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+
+/* Animated gradient text */
+.gradient-animate {
+  background: linear-gradient(90deg, #0F4C81, #2563EB, #00C896, #2563EB, #0F4C81);
+  background-size: 200% auto;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 6s ease infinite;
+}
+
+/* Typing cursor */
+.typer-cursor::after {
+  content: '|'; color: var(--accent-light); animation: blink 1s step-end infinite;
+  margin-left: 2px; font-weight: 300;
+}
+
+/* Shimmer skeleton */
+.skeleton {
+  background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface-3) 50%, var(--surface-2) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: var(--radius-sm);
+}
+
+/* Image fade-in */
+.img-fade { opacity: 0; transition: opacity .7s var(--ease); }
+.img-fade.loaded { opacity: 1; }
+
+/* Hover lift */
+.lift { transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
+.lift:hover { transform: translateY(-7px); box-shadow: var(--shadow-lg); }
+
+/* Card tilt */
+.tilt { transition: transform .2s ease-out; transform-style: preserve-3d; will-change: transform; }
+
+/* Animated underline */
+.underline-anim { position: relative; }
+.underline-anim::after {
+  content: ''; position: absolute; left: 0; bottom: -4px; height: 2.5px; width: 100%;
+  background: var(--grad-accent); transform: scaleX(0); transform-origin: right;
+  transition: transform .4s var(--ease); border-radius: 2px;
+}
+.underline-anim:hover::after { transform: scaleX(1); transform-origin: left; }
+
+/* Button glow pulse */
+.glow-pulse { animation: btnGlow 2.4s ease-in-out infinite; }
+@keyframes btnGlow {
+  0%, 100% { box-shadow: 0 10px 25px rgba(37, 99, 235, 0.30); }
+  50% { box-shadow: 0 14px 38px rgba(37, 99, 235, 0.55), 0 0 0 6px rgba(37, 99, 235, 0.08); }
+}
+
+/* Parallax */
+.parallax-shape { will-change: transform; transition: transform .3s ease-out; }
+
+/* Stagger entrance helper */
+.stagger > * { opacity: 0; animation: fadeUp .6s var(--ease) forwards; }
+.stagger > *:nth-child(1) { animation-delay: .05s; }
+.stagger > *:nth-child(2) { animation-delay: .12s; }
+.stagger > *:nth-child(3) { animation-delay: .19s; }
+.stagger > *:nth-child(4) { animation-delay: .26s; }
+.stagger > *:nth-child(5) { animation-delay: .33s; }
+.stagger > *:nth-child(6) { animation-delay: .40s; }
+
+/* Floating action label slide */
+@keyframes labelIn { from { opacity: 0; right: 60px; } to { opacity: 1; right: 72px; } }
+
+/* Reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important; scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .hero-slide { transition: opacity .3s; transform: none; }
+}

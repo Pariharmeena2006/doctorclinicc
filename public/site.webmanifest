@@ -1,0 +1,12 @@
+{
+  "name": "MediCare+ Multispeciality Clinic",
+  "short_name": "MediCare+",
+  "description": "Premium multispeciality clinic in Bengaluru offering expert healthcare across 12 departments.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FBFF",
+  "theme_color": "#0F4C81",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Article | MediCare+ Multispeciality Clinic</title>
+  <meta name="description" content="Read the full article from our MediCare+ health blog — expert medical advice from our specialist doctors." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://medicareplus.in/blog-details.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Blog Article | MediCare+" />
+  <meta property="og:description" content="Expert medical article from MediCare+." />
+  <meta property="og:image" content="./images/banner 1.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="blog">
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 id="bdTitle">Article</h1>
+        <p id="bdCat">Health Insights</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a><span>/</span><a href="./blog.html">Blog</a><span>/</span><span class="current">Article</span></nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="blog-detail-grid">
+          <article class="blog-main reveal" id="blogMain"></article>
+
+          <aside class="sidebar">
+            <div class="sb-card reveal">
+              <h3>Search</h3>
+              <form class="sb-search" onsubmit="return false">
+                <input type="search" placeholder="Search articles..." aria-label="Search">
+                <button aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></button>
+              </form>
+            </div>
+            <div class="sb-card reveal">
+              <h3>Categories</h3>
+              <ul class="sb-cat-list" id="catList"></ul>
+            </div>
+            <div class="sb-card reveal">
+              <h3>Recent Posts</h3>
+              <div id="recentPosts"></div>
+            </div>
+            <div class="sb-card reveal">
+              <h3>Popular Tags</h3>
+              <div class="sb-tags">
+                <a href="#">Heart Health</a><a href="#">Diabetes</a><a href="#">Childcare</a>
+                <a href="#">Skin Care</a><a href="#">Joint Pain</a><a href="#">Migraine</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div id="floatingBtns"></div>
+
+  <script type="module">
+    import { initApp } from './js/main.js';
+    import { BLOG_POSTS, BLOG_CATEGORIES } from './js/data.js';
+    import { icon } from './js/icons.js';
+    initApp();
+
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('post') || BLOG_POSTS[0].slug;
+    const b = BLOG_POSTS.find(x => x.slug === slug) || BLOG_POSTS[0];
+
+    document.getElementById('bdTitle').textContent = b.title;
+    document.getElementById('bdCat').textContent = b.cat;
+    document.title = `${b.title} | MediCare+ Blog`;
+
+    document.getElementById('blogMain').innerHTML = `
+      <div class="bc-meta">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> ${new Date(b.date).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> ${b.author}</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg> ${b.cat}</span>
+      </div>
+      <h1>${b.title}</h1>
+      <div class="bm-hero"><img class="img-fade" src="${b.img}" alt="${b.title}" loading="lazy"></div>
+      <p>${b.excerpt} In this comprehensive guide, we explore the topic in depth, sharing insights drawn from years of clinical practice and the latest medical research. Our goal is to empower you with the knowledge to make confident decisions about your health.</p>
+      <h2>Understanding the Basics</h2>
+      <p>Health is not merely the absence of disease but a state of complete physical, mental and social wellbeing. Modern medicine has made remarkable advances, yet the foundation of good health remains rooted in everyday habits &mdash; balanced nutrition, regular movement, quality sleep and consistent preventive check-ups.</p>
+      <blockquote>"The greatest wealth is health. Investing in your wellbeing today pays dividends for decades to come." &mdash; ${b.author}</blockquote>
+      <h2>Key Warning Signs to Watch For</h2>
+      <p>Your body often gives early signals when something is not right. Paying attention to these can lead to earlier diagnosis and dramatically better outcomes. Some signs you should never ignore:</p>
+      <ul>
+        <li>Persistent or unusual pain that does not resolve within a few days</li>
+        <li>Unexplained changes in weight, appetite or energy levels</li>
+        <li>Sudden changes in vision, speech or mobility</li>
+        <li>Chronic fatigue that interferes with daily activities</li>
+        <li>Any symptom that concerns you &mdash; when in doubt, get checked</li>
+      </ul>
+      <h2>Practical Steps You Can Take Today</h2>
+      <p>Prevention is always better than cure. Small, consistent changes create powerful long-term results. Start with one habit, master it, then build the next. Here are the most impactful actions recommended by our specialists:</p>
+      <ul>
+        <li>Schedule an annual full-body health check-up &mdash; early detection saves lives</li>
+        <li>Stay hydrated and aim for 7-8 hours of quality sleep each night</li>
+        <li>Incorporate at least 30 minutes of moderate activity into your daily routine</li>
+        <li>Limit processed foods; favour fresh, whole and seasonal produce</li>
+        <li>Manage stress through mindfulness, breathing or a hobby you love</li>
+      </ul>
+      <h2>When to See a Doctor</h2>
+      <p>If you experience any of the warning signs above, or if you simply have not had a check-up in over a year, it is time to book a consultation. Our specialists at MediCare+ are here to listen, evaluate and guide you with personalised advice. Do not wait for symptoms to worsen &mdash; proactive care is the smartest investment you can make in your health.</p>
+      <p>Remember, you are never alone in your health journey. Our team is committed to walking alongside you with expertise, compassion and respect. Reach out today &mdash; your future self will thank you.</p>
+      <div class="blog-tags">
+        <a href="#">${b.cat}</a><a href="#">Health Tips</a><a href="#">Prevention</a><a href="#">Wellness</a><a href="#">Expert Advice</a>
+      </div>`;
+
+    document.getElementById('catList').innerHTML = BLOG_CATEGORIES.map(c => `
+      <li><a href="./blog.html">${c.name}</a><span class="count">${c.count}</span></li>`).join('');
+
+    const recent = BLOG_POSTS.filter(p => p.slug !== slug).slice(0, 4);
+    document.getElementById('recentPosts').innerHTML = recent.map(p => `
+      <div class="sb-post">
+        <img class="img-fade" src="${p.img}" alt="${p.title}" loading="lazy">
+        <a href="./blog-details.html?post=${p.slug}">
+          <div class="sbp-meta">${new Date(p.date).toLocaleDateString('en-US',{month:'short',day:'numeric'})} &middot; ${p.cat}</div>
+          <b>${p.title}</b>
+        </a>
+      </div>`).join('');
+
+    requestAnimationFrame(() => {
+      document.querySelectorAll('.reveal:not(.in)').forEach(el => {
+        const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        io.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+/* =============================================================
+   MediCare+ — Responsive  (v2 — premium refinement)
+   ============================================================= */
+
+/* ---------- Large desktops ---------- */
+@media (max-width: 1240px) {
+  .container { padding: 0 30px; }
+  .stats-grid { gap: 0; }
+  .section { padding: 92px 0; }
+}
+
+/* ---------- Laptop / small desktop ---------- */
+@media (max-width: 1080px) {
+  .nav-menu { gap: 0; }
+  .nav-menu a { padding: 10px 11px; font-size: 0.9rem; }
+  .grid-4 { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+  .footer-newsletter { grid-column: 1 / -1; }
+  .doctor-detail-grid { grid-template-columns: 320px 1fr; gap: 32px; }
+  .department-detail-grid { grid-template-columns: 1fr 350px; gap: 32px; }
+  .blog-detail-grid { grid-template-columns: 1fr 310px; gap: 34px; }
+  .cta-banner { padding: 52px; }
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 920px) {
+  .section { padding: 76px 0; }
+  .nav-menu, .nav-cta { display: none; }
+  .hamburger { display: flex; }
+
+  .hero { height: clamp(560px, 82vh, 740px); }
+  .hero-review, .hero-doc-card { display: none; }
+  .hero-nav { bottom: 84px; }
+  .hero-dots { bottom: 92px; }
+
+  .stats { margin-top: -44px; }
+  .stats-grid { grid-template-columns: repeat(3, 1fr); padding: 26px 18px; }
+  .stat:nth-child(4)::before, .stat:nth-child(5)::before { display: none; }
+  .stat:nth-child(4), .stat:nth-child(5) { margin-top: 20px; }
+  .stat + .stat::before { display: none; }
+  .stat:nth-child(3n+1)::before { display: none; }
+
+  .about-grid { grid-template-columns: 1fr; gap: 28px; }
+  .about-media { max-width: 500px; margin: 0 auto; }
+  .about-media .exp-card { left: 16px; }
+  .about-media .float-badge { right: 8px; }
+
+  .about-media .main-img { width: 100%; height: auto; }
+  .about-media .exp-card { max-width: calc(100% - 32px); }
+
+  .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: 1fr; gap: 26px; }
+
+  .why-card { padding: 26px 24px; }
+
+  .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+  .contact-cards { grid-template-columns: 1fr; }
+  .contact-map { min-height: 380px; }
+
+  .cta-banner { padding: 44px 36px; flex-direction: column; text-align: center; }
+  .cta-banner .cta-actions { justify-content: center; }
+
+  .blog-detail-grid { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+  .doctor-detail-grid { grid-template-columns: 1fr; }
+  .ddoc-photo { position: static; max-width: 380px; margin: 0 auto; }
+  .department-detail-grid { grid-template-columns: 1fr; }
+  .dd-features { grid-template-columns: 1fr; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .footer-about { grid-column: 1 / -1; }
+  .footer-newsletter { grid-column: 1 / -1; }
+  .footer { padding: 64px 0 0; }
+
+  /* Ensure proper image display on tablet */
+  .service-card .sc-img img, .doctor-card .dc-img img, .blog-card .bc-img img, .facility-card img, .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* Fix About page spacing on tablet */
+  body[data-page="about"] .section { padding: 50px 0; }
+  body[data-page="about"] .section-sm { padding: 35px 0; }
+  body[data-page="about"] .section.bg-alt:last-of-type { padding-bottom: 35px; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  :root { --gutter: 18px; }
+  .container { padding: 0 18px; max-width: 100%; }
+  .section { padding: 58px 0; }
+  .section-head { margin-bottom: 38px; }
+  .page-hero { padding: 52px 0 46px; }
+  .breadcrumb { font-size: 0.88rem; }
+
+  /* Fix About page spacing on mobile */
+  body[data-page="about"] .section { padding: 40px 0; }
+  body[data-page="about"] .section-sm { padding: 30px 0; }
+  body[data-page="about"] .section.bg-alt:last-of-type { padding-bottom: 30px; }
+  body[data-page="about"] .section-head { margin-bottom: 30px; }
+
+  .topbar { font-size: 0.78rem; padding: 9px 0; }
+  .topbar .container { justify-content: center; }
+  .topbar-info { gap: 15px; justify-content: center; }
+  .topbar-info .tb-hide { display: none; }
+  .topbar-social { display: none; }
+
+  .navbar { padding: 15px 0; }
+  .logo { font-size: 1.16rem; }
+  .logo-mark { width: 41px; height: 41px; }
+  .logo-mark svg { width: 23px; height: 23px; }
+
+  .hero { height: clamp(520px, 75vh, 700px); }
+  .hero-title { font-size: clamp(1.85rem, 7.5vw, 2.5rem); }
+  .hero-desc { font-size: 1.02rem; }
+  .hero-cta { flex-direction: column; gap: 14px; }
+  .hero-cta .btn { width: 100%; }
+  .hero-emergency { width: 100%; }
+  .hero-nav { bottom: 72px; left: 18px; }
+  .hero-nav button { width: 44px; height: 44px; }
+  .hero-dots { bottom: 80px; right: 18px; }
+  .scroll-indicator { display: none; }
+
+  .stats { margin-top: -32px; }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; padding: 24px 12px; }
+  .stat { padding: 15px 8px; }
+  .stat:nth-child(3), .stat:nth-child(4), .stat:nth-child(5) { margin-top: 0; }
+  .stat + .stat::before { display: none !important; }
+  .stat:nth-child(3n+1)::before { display: none; }
+  .stat:nth-child(odd) { border-right: 1px solid var(--border); }
+  .stat:nth-child(1), .stat:nth-child(2) { border-bottom: 1px solid var(--border); padding-bottom: 18px; }
+  .stat:nth-child(3), .stat:nth-child(4) { padding-top: 18px; }
+
+  .about-mv { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+  .about-mv .mv-card { padding: 22px 20px; }
+  .feature-list { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
+  .about-media .exp-card {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    transform: none;
+    width: fit-content;
+    max-width: calc(100% - 36px);
+    margin: 24px auto 0;
+    padding: 18px 20px;
+  }
+  .about-media .exp-card b { font-size: 1.9rem; }
+  .about-media .float-badge { display: none; }
+
+  .grid-3, .grid-4, .grid-2, .gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+  .grid { grid-auto-rows: minmax(0, auto); }
+
+  /* Reduce padding for feature cards section on About page */
+  body[data-page="about"] .section.bg-alt:last-of-type { padding-bottom: 48px; }
+
+  .service-card, .doctor-card, .blog-card, .info-card, .facility-card, .gallery-item { min-height: 100%; }
+  .service-card .sc-body { padding: 24px 20px 24px; }
+  .service-card h3 { font-size: 1.18rem; }
+  .service-card p { font-size: 0.95rem; }
+  .service-card .sc-img { min-height: 200px; aspect-ratio: 16/10; }
+  .service-card .sc-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .doctor-card .dc-body, .blog-card .bc-body, .info-card, .why-card { padding: 22px 20px; }
+  .doctor-card .dc-actions { flex-direction: column; gap: 12px; }
+  .doctor-card .dc-actions .btn, .hero-cta .btn, .cta-banner .btn { width: 100%; }
+  .doctor-card h3 { font-size: 1.12rem; }
+  .doctor-card .dc-spec, .doctor-card .dc-meta { font-size: 0.82rem; }
+  .doctor-card .dc-img { aspect-ratio: 1/1.12; }
+  .doctor-card .dc-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .blog-card .bc-link, .blog-card .bc-meta { font-size: 0.84rem; }
+  .blog-card h3 { font-size: 1.12rem; }
+  .blog-card p { font-size: 0.92rem; }
+  .blog-card .bc-img { aspect-ratio: 16/10; }
+  .blog-card .bc-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .gallery-item { aspect-ratio: 1/1; min-height: 200px; }
+  .gallery-item img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .gallery-item .gi-overlay { opacity: 1; }
+  .gallery-item .gi-zoom { opacity: 1; transform: scale(1); }
+  #servicesGrid .service-card { min-height: auto; }
+  #servicesGrid .service-card .sc-body { padding: 24px 20px 24px; }
+  .facility-card { aspect-ratio: 4/3; }
+  .facility-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .facility-card .fc-overlay p { max-height: 90px; opacity: 1; transform: translateY(0); }
+
+  .testimonial-inner { padding: 36px 24px; }
+  .testimonial .quote-mark { display: none; }
+  .testimonial p { font-size: 1rem; line-height: 1.7; }
+  .testimonial .t-author { gap: 12px; }
+
+  .cta-banner { padding: 34px 24px; border-radius: var(--radius-lg); }
+  .cta-banner h2 { font-size: 1.5rem; }
+  .cta-banner .cta-actions { width: 100%; gap: 12px; }
+  .cta-banner .cta-actions .btn { width: 100%; }
+
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+  .contact-form-wrap, .blog-main, .dd-main, .ddoc-info { padding: 26px; }
+  .legal { padding: 26px; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .footer { padding: 56px 0 0; }
+  .footer-bottom { flex-direction: column; text-align: center; gap: 9px; }
+
+  .floating-btns { right: 16px; bottom: 16px; gap: 11px; }
+  .floating-btns a, .floating-btns button { width: 49px; height: 49px; }
+  .floating-btns svg { width: 21px; height: 21px; }
+  .floating-btns a::after, .floating-btns button::after { display: none; }
+
+  .blog-detail-grid, .doctor-detail-grid, .department-detail-grid, .contact-grid, .about-grid { grid-template-columns: 1fr; }
+  .sidebar { position: static; }
+  .ddoc-photo { position: static; max-width: 380px; margin: 0 auto; }
+  .dd-features { grid-template-columns: 1fr; }
+
+  .popup { padding: 36px 26px; }
+}
+
+/* ---------- Small mobile ---------- */
+@media (max-width: 380px) {
+  .grid-3, .grid-4, .grid-2, .gallery-grid, .about-mv, .feature-list { grid-template-columns: 1fr; }
+  .hero-title { font-size: 1.72rem; }
+  .btn { padding: 12px 22px; font-size: 0.88rem; }
+  .section-head .eyebrow { font-size: 0.7rem; padding: 6px 14px; }
+  .topbar-info { gap: 11px; }
+}
+
+
+/* ---------- Print ---------- */
+@media print {
+  .header, .topbar, .floating-btns, .footer, .mobile-menu, .mobile-overlay, .hero-nav, .hero-dots, .scroll-indicator, .loader { display: none !important; }
+  body { background: white; color: #000; }
+  .section { padding: 20px 0; }
+  .hero { height: auto; min-height: 0; }
+  .hero-slide { position: relative; opacity: 1; }
+  a { color: #000; }
+}

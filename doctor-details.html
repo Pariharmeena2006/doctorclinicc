@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Profile | MediCare+ Multispeciality Clinic</title>
+  <meta name="description" content="View detailed profile, qualifications, experience and achievements of our specialist doctors at MediCare+." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://medicareplus.in/doctor-details.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Doctor Profile | MediCare+" />
+  <meta property="og:description" content="Specialist doctor profile at MediCare+." />
+  <meta property="og:image" content="./images/banner 1.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="doctors">
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 id="docName">Doctor Profile</h1>
+        <p id="docSpec">Specialist</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a><span>/</span><a href="./doctors.html">Doctors</a><span>/</span><span class="current">Profile</span></nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="doctor-detail-grid">
+          <aside class="ddoc-photo reveal left">
+            <img id="docImg" class="img-fade" src="./images/doctor 1.webp" alt="Doctor Profile" loading="lazy">
+            <div class="ddoc-contact">
+              <a href="./appointment.html" class="btn btn-primary btn-block">Book Appointment</a>
+              <a href="tel:+919876543210" class="btn btn-outline btn-block">Call Now</a>
+              <div style="display:flex;gap:8px;margin-top:14px;justify-content:center">
+                <a href="#" class="footer-social" style="width:38px;height:38px;border-radius:50%;background:var(--surface-3);display:grid;place-items:center;color:var(--primary)">📘</a>
+                <a href="#" style="width:38px;height:38px;border-radius:50%;background:var(--surface-3);display:grid;place-items:center;color:var(--primary)">🐦</a>
+                <a href="#" style="width:38px;height:38px;border-radius:50%;background:var(--surface-3);display:grid;place-items:center;color:var(--primary)">🔗</a>
+              </div>
+            </div>
+          </aside>
+          <div class="ddoc-info reveal right" id="docInfo"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div id="floatingBtns"></div>
+
+  <script type="module">
+    import { initApp } from './js/main.js';
+    import { DOCTORS } from './js/data.js';
+    import { icon } from './js/icons.js';
+    initApp();
+
+    const params = new URLSearchParams(location.search);
+    const slug = params.get('doc') || DOCTORS[0].slug;
+    const d = DOCTORS.find(x => x.slug === slug) || DOCTORS[0];
+
+    const docImg = document.getElementById('docImg');
+    docImg.src = d.img || './images/doctor 1.webp';
+    docImg.alt = d.name;
+
+    document.getElementById('docName').textContent = d.name;
+    document.getElementById('docSpec').textContent = d.spec;
+    document.title = `${d.name} — ${d.spec} | MediCare+`;
+
+    document.getElementById('docInfo').innerHTML = `
+      <h1>${d.name}</h1>
+      <div class="ddoc-spec">${d.spec} &middot; ${d.dept}</div>
+      <p>With ${d.exp} of clinical experience, ${d.name} is one of the most respected ${d.spec.toLowerCase()}s in Bengaluru. ${d.name.split(' ')[0]} combines deep expertise with a warm, patient-first approach that has earned the trust of thousands of families.</p>
+      <div class="ddoc-meta">
+        <div class="m-item"><div class="m-label">Qualification</div><div class="m-val">${d.qual}</div></div>
+        <div class="m-item"><div class="m-label">Experience</div><div class="m-val">${d.exp}</div></div>
+        <div class="m-item"><div class="m-label">Department</div><div class="m-val">${d.dept}</div></div>
+        <div class="m-item"><div class="m-label">Languages</div><div class="m-val">${d.lang}</div></div>
+      </div>
+      <h2>About</h2>
+      <p>${d.name} completed ${d.qual} from a premier institute and has trained at leading hospitals nationally and internationally. Specialising in ${d.dept.toLowerCase()}, ${d.name.split(' ')[0]} has successfully treated thousands of patients with complex conditions and is known for meticulous diagnosis and personalised treatment plans.</p>
+      <h2>Expertise</h2>
+      <ul class="feature-list" style="grid-template-columns:1fr 1fr">
+        <li><span class="tick">${icon('check')}</span> Advanced ${d.dept} Diagnosis</li>
+        <li><span class="tick">${icon('check')}</span> Personalised Treatment Plans</li>
+        <li><span class="tick">${icon('check')}</span> Minimally Invasive Procedures</li>
+        <li><span class="tick">${icon('check')}</span> Preventive Health Counselling</li>
+      </ul>
+      <h2>Education &amp; Experience</h2>
+      <div class="ddoc-timeline">
+        <div class="tl-item"><div class="tl-year">2002</div><div class="tl-body"><b>MBBS — Bangalore Medical College</b><span>Completed undergraduate medical education with honours.</span></div></div>
+        <div class="tl-item"><div class="tl-year">2007</div><div class="tl-body"><b>${d.qual.split(',')[0].trim()} — AIIMS, New Delhi</b><span>Postgraduate specialisation in ${d.dept}.</span></div></div>
+        <div class="tl-item"><div class="tl-year">2012</div><div class="tl-body"><b>Senior Consultant — Manipal Hospital</b><span>Led the ${d.dept} unit for 6 years before joining MediCare+.</span></div></div>
+        <div class="tl-item"><div class="tl-year">2018</div><div class="tl-body"><b>Lead Specialist — MediCare+</b><span>Currently heading the ${d.dept} department.</span></div></div>
+      </div>
+      <h2>Awards &amp; Recognition</h2>
+      <ul class="feature-list" style="grid-template-columns:1fr">
+        <li><span class="tick">${icon('award')}</span> Best ${d.dept} Consultant Award — 2021</li>
+        <li><span class="tick">${icon('award')}</span> Karnataka Healthcare Excellence — 2019</li>
+        <li><span class="tick">${icon('award')}</span> Featured in "Top 50 Doctors in Bengaluru" — 2023</li>
+      </ul>`;
+  </script>
+</body>
+</html>

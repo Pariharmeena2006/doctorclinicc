@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book an Appointment | MediCare+ Multispeciality Clinic</title>
+  <meta name="description" content="Book an appointment with MediCare+ specialists online. Choose your department, doctor, preferred date and time in minutes." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://medicareplus.in/appointment.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Book an Appointment | MediCare+" />
+  <meta property="og:description" content="Schedule your visit with our specialists." />
+  <meta property="og:image" content="./images/banner 1.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body data-page="appointment">
+  <div id="siteHeader"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Book an Appointment</h1>
+        <p>Schedule your visit with our expert specialists in minutes.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a><span>/</span><span class="current">Appointment</span></nav>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid" style="align-items:start">
+          <div class="reveal left">
+            <div class="contact-form-wrap">
+              <h2 style="margin-bottom:8px">Appointment Form</h2>
+              <p style="margin-bottom:24px">Fill in your details and we'll confirm within 30 minutes during working hours.</p>
+              <form id="appointmentForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="apName">Full Name <span class="req">*</span></label>
+                    <input type="text" id="apName" class="form-control" placeholder="e.g. Rajesh Kumar" autocomplete="name">
+                    <div class="form-error">Please enter your full name</div>
+                  </div>
+                  <div class="form-group">
+                    <label for="apPhone">Phone Number <span class="req">*</span></label>
+                    <input type="tel" id="apPhone" class="form-control" placeholder="+91 98765 43210" autocomplete="tel">
+                    <div class="form-error">Enter a valid phone number</div>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="apEmail">Email Address <span class="req">*</span></label>
+                    <input type="email" id="apEmail" class="form-control" placeholder="you@example.com" autocomplete="email">
+                    <div class="form-error">Enter a valid email</div>
+                  </div>
+                  <div class="form-group">
+                    <label for="apDept">Select Department <span class="req">*</span></label>
+                    <select id="apDept" class="form-control">
+                      <option value="">Choose department</option>
+                    </select>
+                    <div class="form-error">Please select a department</div>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="apDoctor">Select Doctor <span class="req">*</span></label>
+                    <select id="apDoctor" class="form-control">
+                      <option value="">Select Doctor</option>
+                    </select>
+                    <div class="form-error">Please select a doctor</div>
+                  </div>
+                  <div class="form-group">
+                    <label for="apDate">Preferred Date <span class="req">*</span></label>
+                    <input type="date" id="apDate" class="form-control">
+                    <div class="form-error">Please choose a date</div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="apTime">Preferred Time <span class="req">*</span></label>
+                  <input type="time" id="apTime" class="form-control">
+                  <div class="form-error">Please choose a time</div>
+                </div>
+                <div class="form-group">
+                  <label for="apMsg">Message (optional)</label>
+                  <textarea id="apMsg" class="form-control" placeholder="Describe your symptoms or any specific concerns..." rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block btn-lg">Confirm Appointment</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="reveal right">
+            <div class="contact-info-card" style="text-align:left;margin-bottom:18px">
+              <div style="display:flex;gap:14px;align-items:flex-start">
+                <div class="cic-icon" style="margin:0;flex:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+                <div><h4>Working Hours</h4><p>Mon - Sat: 8:00 AM - 10:00 PM<br>Sun: 9:00 AM - 2:00 PM<br>Emergency: 24x7</p></div>
+              </div>
+            </div>
+            <div class="contact-info-card" style="text-align:left;margin-bottom:18px">
+              <div style="display:flex;gap:14px;align-items:flex-start">
+                <div class="cic-icon" style="margin:0;flex:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                <div><h4>Need Help?</h4><p>Call us at <a href="tel:+919876543210">+91 98765 43210</a><br>or WhatsApp anytime.</p></div>
+              </div>
+            </div>
+            <div class="cta-banner" style="padding:30px;flex-direction:column;text-align:center">
+              <h3 style="color:#fff;margin-bottom:8px">Emergency 24x7</h3>
+              <p style="margin-bottom:16px">For medical emergencies, call our helpline immediately.</p>
+              <a href="tel:108" class="btn btn-white btn-block btn-lg">Call 108 Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <div id="floatingBtns"></div>
+
+  <script type="module">
+    import { initApp } from './js/main.js';
+    import { initAppointment } from './js/appointment.js';
+    import { DEPARTMENTS } from './js/data.js';
+    initApp();
+
+    // Populate department dropdown
+    const deptSel = document.getElementById('apDept');
+    deptSel.innerHTML = '<option value="">Choose department</option>' +
+      DEPARTMENTS.map(d => `<option value="${d.name}">${d.name}</option>`).join('');
+
+    // Pre-select department from URL
+    const params = new URLSearchParams(location.search);
+    const deptSlug = params.get('dept');
+    if (deptSlug) {
+      const dept = DEPARTMENTS.find(d => d.slug === deptSlug);
+      if (dept) deptSel.value = dept.name;
+    }
+
+    initAppointment();
+  </script>
+</body>
+</html>
