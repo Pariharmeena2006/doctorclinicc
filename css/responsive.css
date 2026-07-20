@@ -130,6 +130,17 @@
 
   .about-mv { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
   .about-mv .mv-card { padding: 22px 20px; }
+
+  .trust-grid { grid-template-columns: 1fr; gap: 40px; }
+  .trust-media { max-width: 500px; margin: 0 auto; }
+  .trust-badge { left: 12px; bottom: 30px; padding: 16px 20px; }
+  .trust-content { gap: 24px; }
+  .trust-item { gap: 14px; }
+  .ti-icon { width: 46px; height: 46px; }
+  .ti-icon svg { width: 22px; height: 22px; }
+
+  .dept-card { padding: 26px 22px; }
+  .dept-icon { width: 64px; height: 64px; font-size: 1.8rem; margin-bottom: 16px; }
   .feature-list { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
   .about-media .exp-card {
     position: relative;
@@ -146,6 +157,24 @@
 
   .grid-3, .grid-4, .grid-2, .gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
   .grid { grid-auto-rows: minmax(0, auto); }
+
+  .trust-grid { grid-template-columns: 1fr; gap: 32px; }
+  .trust-media { max-width: 100%; }
+  .trust-badge { left: 10px; bottom: 20px; padding: 14px 18px; }
+  .tb-icon { width: 38px; height: 38px; font-size: 1.2rem; }
+  .tb-text strong { font-size: 0.92rem; }
+  .tb-text span { font-size: 0.76rem; }
+  .trust-content { gap: 20px; }
+  .trust-item { gap: 12px; }
+  .ti-icon { width: 42px; height: 42px; }
+  .ti-icon svg { width: 20px; height: 20px; }
+  .ti-text h4 { font-size: 1.04rem; }
+  .ti-text p { font-size: 0.86rem; }
+
+  .dept-card { padding: 22px 18px; }
+  .dept-icon { width: 56px; height: 56px; font-size: 1.6rem; margin-bottom: 14px; }
+  .dept-card h3 { font-size: 1.12rem; }
+  .dept-card p { font-size: 0.88rem; }
 
   /* Reduce padding for feature cards section on About page */
   body[data-page="about"] .section.bg-alt:last-of-type { padding-bottom: 48px; }
@@ -219,6 +248,23 @@
   .btn { padding: 12px 22px; font-size: 0.88rem; }
   .section-head .eyebrow { font-size: 0.7rem; padding: 6px 14px; }
   .topbar-info { gap: 11px; }
+
+  .trust-grid { gap: 24px; }
+  .trust-badge { left: 8px; bottom: 16px; padding: 12px 16px; }
+  .tb-icon { width: 34px; height: 34px; font-size: 1.1rem; }
+  .tb-text strong { font-size: 0.88rem; }
+  .tb-text span { font-size: 0.72rem; }
+  .trust-content { gap: 16px; }
+  .trust-item { gap: 10px; }
+  .ti-icon { width: 38px; height: 38px; }
+  .ti-icon svg { width: 18px; height: 18px; }
+  .ti-text h4 { font-size: 1rem; }
+  .ti-text p { font-size: 0.84rem; }
+
+  .dept-card { padding: 20px 16px; }
+  .dept-icon { width: 52px; height: 52px; font-size: 1.5rem; margin-bottom: 12px; }
+  .dept-card h3 { font-size: 1.08rem; }
+  .dept-card p { font-size: 0.86rem; }
 }
 
 

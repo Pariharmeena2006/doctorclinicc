@@ -40,18 +40,18 @@ export const DOCTORS = [
 ];
 
 export const DEPARTMENTS = [
-  { name: 'General Physician', desc: 'Comprehensive primary care for everyday health concerns and chronic conditions.', img: './images/banner 1.jpeg', slug: 'general-physician', icon: 'stethoscope' },
-  { name: 'Cardiology', desc: 'Advanced heart care with ECG, echo, angioplasty and cardiac rehabilitation.', img: './images/banner 2.jpg', slug: 'cardiology', icon: 'heart' },
-  { name: 'Neurology', desc: 'Diagnosis and treatment of disorders of the brain, spine and nervous system.', img: './images/banner 3.webp', slug: 'neurology', icon: 'brain' },
-  { name: 'Orthopedic', desc: 'Bone, joint and muscle care including joint replacement and sports injury.', img: './images/doctor4.avif', slug: 'orthopedic', icon: 'bone' },
-  { name: 'Dentist', desc: 'Complete dental care from routine cleaning to cosmetic and implant dentistry.', img: './images/banner 1.jpeg', slug: 'dentist', icon: 'tooth' },
-  { name: 'ENT', desc: 'Ear, nose and throat specialists for all ages with advanced micro-surgery.', img: './images/banner 2.jpg', slug: 'ent', icon: 'ear' },
-  { name: 'Pediatrician', desc: 'Gentle, expert care for infants, children and adolescents.', img: './images/banner 3.webp', slug: 'pediatrician', icon: 'child' },
-  { name: 'Gynecology', desc: 'Women’s health, maternity care and minimally invasive gynecology.', img: './images/doctor5.webp', slug: 'gynecology', icon: 'female' },
-  { name: 'Dermatology', desc: 'Skin, hair and nail care with cosmetic and medical dermatology.', img: './images/banner 1.jpeg', slug: 'dermatology', icon: 'skin' },
-  { name: 'Emergency', desc: '24x7 emergency care with rapid response and trauma management.', img: './images/banner 2.jpg', slug: 'emergency', icon: 'ambulance' },
-  { name: 'Diagnostics', desc: 'Full-range lab and imaging diagnostics with same-day reporting.', img: './images/banner 3.webp', slug: 'diagnostics', icon: 'microscope' },
-  { name: 'Physiotherapy', desc: 'Rehabilitation and pain management with modern physiotherapy.', img: './images/doctor6.jpg', slug: 'physiotherapy', icon: 'therapy' },
+  { name: 'General Physician', desc: 'Comprehensive primary care for everyday health concerns and chronic conditions.', img: './images/banner 1.jpeg', slug: 'general-physician', icon: 'stethoscope', doctorId: 'd1' },
+  { name: 'Cardiology', desc: 'Advanced heart care with ECG, echo, angioplasty and cardiac rehabilitation.', img: './images/banner 2.jpg', slug: 'cardiology', icon: 'heart', doctorId: 'd1' },
+  { name: 'Neurology', desc: 'Diagnosis and treatment of disorders of the brain, spine and nervous system.', img: './images/banner 3.webp', slug: 'neurology', icon: 'brain', doctorId: 'd2' },
+  { name: 'Orthopedic', desc: 'Bone, joint and muscle care including joint replacement and sports injury.', img: './images/doctor4.avif', slug: 'orthopedic', icon: 'bone', doctorId: 'd3' },
+  { name: 'Dentist', desc: 'Complete dental care from routine cleaning to cosmetic and implant dentistry.', img: './images/banner 1.jpeg', slug: 'dentist', icon: 'tooth', doctorId: 'd1' },
+  { name: 'ENT', desc: 'Ear, nose and throat specialists for all ages with advanced micro-surgery.', img: './images/banner 2.jpg', slug: 'ent', icon: 'ear', doctorId: 'd2' },
+  { name: 'Pediatrician', desc: 'Gentle, expert care for infants, children and adolescents.', img: './images/banner 3.webp', slug: 'pediatrician', icon: 'child', doctorId: 'd5' },
+  { name: 'Gynecology', desc: 'Women\'s health, maternity care and minimally invasive gynecology.', img: './images/doctor5.webp', slug: 'gynecology', icon: 'female', doctorId: 'd4' },
+  { name: 'Dermatology', desc: 'Skin, hair and nail care with cosmetic and medical dermatology.', img: './images/banner 1.jpeg', slug: 'dermatology', icon: 'skin', doctorId: 'd6' },
+  { name: 'Emergency', desc: '24x7 emergency care with rapid response and trauma management.', img: './images/banner 2.jpg', slug: 'emergency', icon: 'ambulance', doctorId: 'd1' },
+  { name: 'Diagnostics', desc: 'Full-range lab and imaging diagnostics with same-day reporting.', img: './images/banner 3.webp', slug: 'diagnostics', icon: 'microscope', doctorId: 'd1' },
+  { name: 'Physiotherapy', desc: 'Rehabilitation and pain management with modern physiotherapy.', img: './images/doctor6.jpg', slug: 'physiotherapy', icon: 'therapy', doctorId: 'd3' },
 ];
 
 export const FACILITIES = [

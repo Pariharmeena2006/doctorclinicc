@@ -86,25 +86,65 @@
       </div>
     </section>
 
-    <!-- STATS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">By the Numbers</span>
-          <h2>Our <span class="gradient-text">Impact</span></h2>
-        </div>
-        <div class="stats reveal"><div class="stats-grid" id="statsGrid"></div></div>
-      </div>
-    </section>
-
-    <!-- FEATURE CARDS -->
+    <!-- WHY PATIENTS TRUST US -->
     <section class="section bg-alt">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Why Families Trust Us</span>
-          <h2>The MediCare+ <span class="gradient-text">Promise</span></h2>
+          <span class="eyebrow">Why Patients Trust Us</span>
+          <h2>Why Families Choose <span class="gradient-text">MediCare+</span></h2>
+          <p>For over two decades, families across Bengaluru have trusted us with their most precious asset — their health.</p>
         </div>
-        <div class="grid grid-4" id="featuresGrid"></div>
+        <div class="trust-grid reveal">
+          <div class="trust-media">
+            <img src="./images/doctor3.jpeg" alt="MediCare+ Healthcare" class="trust-img img-fade" loading="lazy">
+            <div class="trust-badge">
+              <div class="tb-icon">✓</div>
+              <div class="tb-text">
+                <strong>NABH Accredited</strong>
+                <span>Highest quality standards</span>
+              </div>
+            </div>
+          </div>
+          <div class="trust-content">
+            <div class="trust-item">
+              <div class="ti-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <div class="ti-text">
+                <h4>Compassionate Care</h4>
+                <p>Every patient is treated like family. Our doctors take time to listen, explain, and involve you in every decision.</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="ti-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div class="ti-text">
+                <h4>24x7 Emergency Support</h4>
+                <p>Our emergency department never closes. With rapid response teams and fully-equipped ambulances, help is always minutes away.</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="ti-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div class="ti-text">
+                <h4>Advanced Technology</h4>
+                <p>From 1.5T MRI to 128-slice CT scan, we invest in the latest diagnostic and surgical technology for accurate diagnosis.</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="ti-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div class="ti-text">
+                <h4>Expert Specialists</h4>
+                <p>60+ specialist doctors with global training and decades of combined experience across all major medical disciplines.</p>
+              </div>
+            </div>
+            <a href="./appointment.html" class="btn btn-primary">Book Your Visit</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -123,37 +163,8 @@
   <div id="floatingBtns"></div>
 
   <script type="module">
-    import { initApp, initCounters } from './js/main.js';
-    import { STATS } from './js/data.js';
-    import { icon } from './js/icons.js';
+    import { initApp } from './js/main.js';
     initApp();
-
-    const statsMap = { patients: 'patients', doctor: 'doctor', award: 'awardStat', branch: 'branch', calendar: 'calendar' };
-    document.getElementById('statsGrid').innerHTML = STATS.map(s => `
-      <div class="stat">
-        <div class="stat-icon">${icon(statsMap[s.icon] || s.icon)}</div>
-        <div class="num" data-counter="${s.value}" data-suffix="${s.suffix}">0</div>
-        <div class="label">${s.label}</div>
-      </div>`).join('');
-
-    const features = [
-      { icon: 'doctor', title: 'Expert Specialists', text: '60+ doctors with global training.' },
-      { icon: 'microscope', title: 'Advanced Tech', text: 'Latest diagnostic equipment.' },
-      { icon: 'clock24', title: '24x7 Emergency', text: 'Always here when you need us.' },
-      { icon: 'rupee', title: 'Affordable Care', text: 'Transparent, honest pricing.' },
-      { icon: 'shield', title: 'Safe & Accredited', text: 'NABH quality certified.' },
-      { icon: 'smile', title: 'Happy Patients', text: '98% satisfaction rating.' },
-      { icon: 'heartPulse', title: 'Compassion First', text: 'Care with a human touch.' },
-      { icon: 'globe', title: '8 Branches', text: 'Care near you, always.' },
-    ];
-    document.getElementById('featuresGrid').innerHTML = features.map((f, i) => `
-      <div class="info-card reveal d${(i % 4) + 1}">
-        <div class="ic-icon">${icon(f.icon)}</div>
-        <h3>${f.title}</h3>
-        <p>${f.text}</p>
-      </div>`).join('');
-
-    initCounters();
   </script>
 </body>
 </html>
