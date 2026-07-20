@@ -157,6 +157,7 @@
 
   .grid-3, .grid-4, .grid-2, .gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
   .grid { grid-auto-rows: minmax(0, auto); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
 
   .trust-grid { grid-template-columns: 1fr; gap: 32px; }
   .trust-media { max-width: 100%; }
@@ -233,6 +234,10 @@
   .floating-btns svg { width: 21px; height: 21px; }
   .floating-btns a::after, .floating-btns button::after { display: none; }
 
+  /* Mobile sticky bar */
+  .mobile-sticky-bar { display: flex; }
+  .floating-btns { bottom: 80px; }
+
   .blog-detail-grid, .doctor-detail-grid, .department-detail-grid, .contact-grid, .about-grid { grid-template-columns: 1fr; }
   .sidebar { position: static; }
   .ddoc-photo { position: static; max-width: 380px; margin: 0 auto; }
@@ -244,6 +249,7 @@
 /* ---------- Small mobile ---------- */
 @media (max-width: 380px) {
   .grid-3, .grid-4, .grid-2, .gallery-grid, .about-mv, .feature-list { grid-template-columns: 1fr; }
+  .grid-4 { grid-template-columns: 1fr; }
   .hero-title { font-size: 1.72rem; }
   .btn { padding: 12px 22px; font-size: 0.88rem; }
   .section-head .eyebrow { font-size: 0.7rem; padding: 6px 14px; }
@@ -265,6 +271,8 @@
   .dept-icon { width: 52px; height: 52px; font-size: 1.5rem; margin-bottom: 12px; }
   .dept-card h3 { font-size: 1.08rem; }
   .dept-card p { font-size: 0.86rem; }
+  .dept-actions { flex-direction: column; }
+  .dept-actions .btn { width: 100%; }
 }
 
 

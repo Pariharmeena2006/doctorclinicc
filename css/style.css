@@ -546,6 +546,8 @@ body[data-page="about"] .section.bg-alt:last-of-type { padding-bottom: 40px; }
 .dept-content { flex: 1; display: flex; flex-direction: column; }
 .dept-card h3 { font-size: 1.22rem; margin-bottom: 12px; }
 .dept-card p { font-size: 0.92rem; margin-bottom: 20px; flex: 1; color: var(--dark-3); line-height: 1.6; }
+.dept-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.dept-actions .btn { flex: 1; min-width: 120px; }
 
 /* ---------- Trust Section ---------- */
 .trust-grid {
@@ -1052,7 +1054,7 @@ select.form-control {
   right: 24px;
   bottom: 24px;
   z-index: 900;
-  display: none !important;
+  display: flex;
   flex-direction: column;
   gap: 13px;
 }
@@ -1078,6 +1080,39 @@ select.form-control {
   font-size: 0.78rem; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .25s, right .25s;
 }
 .floating-btns a:hover::after, .floating-btns button:hover::after { opacity: 1; right: 72px; }
+
+/* ---------- Mobile Sticky Action Bar ---------- */
+.mobile-sticky-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 950;
+  background: var(--white);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -4px 20px rgba(15, 76, 129, 0.12);
+  display: none;
+  padding: 12px var(--gutter);
+  gap: 10px;
+}
+.mobile-sticky-bar a {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--dark);
+  transition: background .25s;
+}
+.mobile-sticky-bar a svg { width: 22px; height: 22px; }
+.mobile-sticky-bar .msb-call { color: var(--secondary); }
+.mobile-sticky-bar .msb-whatsapp { color: #25D366; }
+.mobile-sticky-bar .msb-book { color: var(--accent); }
+.mobile-sticky-bar a:hover { background: var(--surface-2); }
 
 /* ---------- Breadcrumb / Page Hero ---------- */
 .page-hero {

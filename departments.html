@@ -69,7 +69,7 @@
     document.getElementById('departmentsGrid').innerHTML = DEPARTMENTS.map((dept, i) => {
       const doctor = DOCTORS.find(d => d.id === dept.doctorId);
       const doctorLink = doctor ? `./doctor-details.html?doc=${doctor.slug}` : `./appointment.html?dept=${dept.slug}`;
-      const buttonText = doctor ? 'View Specialist' : 'Book Consultation';
+      const appointmentLink = `./appointment.html?dept=${dept.slug}`;
       
       return `
         <article class="dept-card reveal d${(i % 4) + 1}">
@@ -77,7 +77,10 @@
           <div class="dept-content">
             <h3>${dept.name}</h3>
             <p>${dept.desc}</p>
-            <a class="btn btn-outline btn-sm" href="${doctorLink}">${buttonText}</a>
+            <div class="dept-actions">
+              ${doctor ? `<a class="btn btn-outline btn-sm" href="${doctorLink}">View Specialist</a>` : ''}
+              <a class="btn btn-primary btn-sm" href="${appointmentLink}">Book Appointment</a>
+            </div>
           </div>
         </article>
       `;

@@ -6,14 +6,14 @@
 export const CLINIC = {
   name: 'MediCare+',
   tagline: 'Premium Multispeciality Clinic',
-  phone: '+91 98765 43210',
-  phoneRaw: '+919876543210',
+  phone: '+91 00000 00000',
+  phoneRaw: '+910000000000',
   emergency: '108',
   email: 'care@medicareplus.in',
   address: '12 Wellness Avenue, MG Road, Bengaluru 560001',
   hours: 'Mon - Sat: 8:00 AM - 10:00 PM',
   hoursSunday: 'Sun: 9:00 AM - 2:00 PM',
-  whatsapp: '919876543210',
+  whatsapp: '910000000000',
   mapQuery: 'MG Road Bengaluru',
 };
 
@@ -78,10 +78,10 @@ export const STATS = [
 ];
 
 export const TESTIMONIALS = [
-  { name: 'Rajesh Kumar', role: 'Cardiac Patient', img: './images/doctor1.webp', rating: 5, text: 'The cardiology team saved my life. Dr. Aarav Sharma and the ICU staff were exceptional. World-class care with a human touch.' },
+  { name: 'Rajesh Kumar', role: 'Cardiac Patient', img: './images/doctor 1.webp', rating: 5, text: 'The cardiology team saved my life. Dr. Aarav Sharma and the ICU staff were exceptional. World-class care with a human touch.' },
   { name: 'Sneha Patel', role: 'New Mother', img: './images/doctor2.jpeg', rating: 5, text: 'From prenatal to delivery, Dr. Ananya made my pregnancy journey beautiful. The maternity suites are luxurious and the staff so caring.' },
   { name: 'Mohammed Ali', role: 'Orthopedic Patient', img: './images/doctor3.jpeg', rating: 5, text: 'After my knee replacement surgery I am walking pain-free in 3 weeks. The physiotherapy team is outstanding. Highly recommend!' },
-  { name: 'Lakshmi Rao', role: 'Pediatric Parent', img: './images/doctor1.webp', rating: 5, text: 'Dr. Vikram is so gentle with kids. My toddler actually looks forward to his check-ups now. The clinic is spotless and well-organized.' },
+  { name: 'Lakshmi Rao', role: 'Pediatric Parent', img: './images/doctor 1.webp', rating: 5, text: 'Dr. Vikram is so gentle with kids. My toddler actually looks forward to his check-ups now. The clinic is spotless and well-organized.' },
 ];
 
 export const BLOG_POSTS = [

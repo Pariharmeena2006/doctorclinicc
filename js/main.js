@@ -156,11 +156,22 @@ function renderFloating() {
   const host = $('#floatingBtns');
   if (!host) return;
   host.innerHTML = `
-    <a href="https://wa.me/${CLINIC.whatsapp}" class="fab-whatsapp" target="_blank" rel="noopener" data-tip="WhatsApp us" aria-label="WhatsApp">${icon('whatsapp')}</a>
+    <a href="https://wa.me/${CLINIC.whatsapp}?text=Hello%20Doctor,%0A%0AI%20would%20like%20to%20book%20an%20appointment." class="fab-whatsapp" target="_blank" rel="noopener" data-tip="WhatsApp us" aria-label="WhatsApp">${icon('whatsapp')}</a>
     <a href="tel:${CLINIC.phoneRaw}" class="fab-phone" data-tip="Call now" aria-label="Call">${icon('phone')}</a>
     <a href="./appointment.html" class="fab-appointment" data-tip="Book appointment" aria-label="Book appointment">${icon('calendar')}</a>
     <button class="fab-top" id="scrollTop" data-tip="Back to top" aria-label="Back to top">${icon('arrowUp')}</button>
   `;
+
+  // Mobile sticky bar
+  const mobileBar = document.createElement('div');
+  mobileBar.className = 'mobile-sticky-bar';
+  mobileBar.id = 'mobileStickyBar';
+  mobileBar.innerHTML = `
+    <a href="tel:${CLINIC.phoneRaw}" class="msb-call">${icon('phone')}<span>Call</span></a>
+    <a href="https://wa.me/${CLINIC.whatsapp}?text=Hello%20Doctor,%0A%0AI%20would%20like%20to%20book%20an%20appointment." class="msb-whatsapp" target="_blank" rel="noopener">${icon('whatsapp')}<span>WhatsApp</span></a>
+    <a href="./appointment.html" class="msb-book">${icon('calendar')}<span>Book</span></a>
+  `;
+  document.body.appendChild(mobileBar);
 }
 
 /* ---------- Sticky navbar + scroll-to-top ---------- */
